@@ -18,7 +18,7 @@ Building secure software, intelligent systems, and infrastructure.
 
 <td width="33%" valign="top">
 
-### Octópus
+### Jellyfish
 
 **Agentic Cybersecurity**
 
@@ -26,8 +26,8 @@ An agentic LLM for cybersecurity built to reason through security tasks, emit st
 
 <br>
 
-[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/erkanrzgc/octopus)
-[![Weights](https://img.shields.io/badge/Model_Weights-FFD21E?style=flat-square&logo=huggingface&logoColor=111111)](https://huggingface.co/erkanrzgcc/octopus-v0.8.1)
+[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/erkanrzgc/jellyfish)
+[![Weights](https://img.shields.io/badge/Model_Weights-FFD21E?style=flat-square&logo=huggingface&logoColor=111111)](https://huggingface.co/erkanrzgcc/jellyfish-v0.8.1)
 
 </td>
 
